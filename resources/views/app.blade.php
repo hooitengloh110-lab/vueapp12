@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
         <title>{{ config('app.name', 'Laravel') }}</title>
-
+        @routes
         @vite('resources/js/app.js')
         @inertiaHead
 
@@ -14,7 +14,7 @@
         <link href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600" rel="stylesheet" /> -->
 
     </head>
-    <body>
+    <body class="bg-white dark:bg-gray-900 text-gray-800 dark:text-gray-300">
         @inertia
     </body>
 </html>

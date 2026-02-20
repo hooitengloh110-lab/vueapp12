@@ -8,6 +8,7 @@
         "fix:eslint": "eslint --ext .js,.vue resources/js/ --fix"
     },
     "devDependencies": {
+        "@tailwindcss/forms": "^0.5.11",
         "@tailwindcss/vite": "^4.0.0",
         "@vitejs/plugin-vue": "^6.0.4",
         "axios": "^1.11.0",
@@ -15,10 +16,13 @@
         "eslint": "^9.39.2",
         "eslint-plugin-vue": "^10.7.0",
         "laravel-vite-plugin": "^2.0.0",
-        "tailwindcss": "^4.0.0",
+        "tailwindcss": "^4.1.18",
         "vite": "^7.0.7"
     },
     "dependencies": {
-        "@inertiajs/vue3": "^2.3.13"
+        "@inertiajs/vue3": "^2.3.13",
+        "@tailwindcss/postcss": "^4.1.18",
+        "lodash": "^4.17.23",
+        "postcss": "^8.5.6"
     }
 }
